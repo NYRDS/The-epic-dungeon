@@ -25,7 +25,7 @@ return item.init{
     execute = function(self, item, hero, action)
 if action == RPD.Actions.eat then
 local hero = RPD.Dungeon.hero
-hero:eat(item,RPD.Buffs.Hunger.HUNGRY,"RawFish_Taste")
+hero:eat(item,RPD.BuffFactory.HUNGER_HUNGRY,"RawFish_Taste")
 if math.random(1,4) == 1 then
 RPD.affectBuff(hero, RPD.Buffs.Poison , 5)
 end

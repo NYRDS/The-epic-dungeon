@@ -25,7 +25,7 @@ return item.init{
     actions = function() return {RPD.Actions.eat} end,
     execute = function(self, item, hero, action)
         if action == RPD.Actions.eat then
-            hero:eat(item,RPD.Buffs.Hunger.STARVING, RPD.StringsManager:maybeId("Delicious"))
+            hero:eat(item,RPD.BuffFactory.HUNGER_STARVING, RPD.StringsManager:maybeId("Delicious"))
         end
     end
 }

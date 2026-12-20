@@ -19,7 +19,7 @@ rooms, and a level-object driven town. Author: Orange (active through
 
 ```bash
 bash ../../mod_compat_sweep.sh
-TARGETS=the_epic_dungeon bash /path/to/remixed-dungeon/tools/mod_levels_test.sh
+TARGETS=The_epic_dungeon bash /path/to/remixed-dungeon/tools/mod_levels_test.sh
 ```
 
 Boot gate: 403 kinds construct, 0 ctor fails. Bot battery sweeps its floors.

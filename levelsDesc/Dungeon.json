@@ -114,7 +114,7 @@
 
 "HallCastle1":{"kind":"RandomLevel", "depth":31, "file":"levelsDesc/KindLevel/NetherCastleLevel.json", "music":"CastleLevel.ogg", "script":"scripts/actors/Levels/HallCastleLevel", "noBuild":true, "nMobs":0},
       
-"HallCastle2":{"kind":"RandomLevel", "depth":32, "file":"levelsDesc/KindLevel/NetherCastleLevel2.json", "music":"Lava.ogg" , "script":"scripts/actors/Levels/HallCastleLevel" , "noBuild":true, "nMobs":0},
+"HallCastle2":{"kind":"RandomLevel", "depth":32, "file":"levelsDesc/KindLevel/NetherCastleLevel2.json",  "script":"scripts/actors/Levels/HallCastleLevel" , "noBuild":true, "nMobs":0},
     
 "HallCastle3":{"kind":"PredesignedLevel", "depth":33, "file":"levelsDesc/BossLevel/CastleBossLevel.json", "music":"CastleLevel.ogg","script":"scripts/actors/Levels/HallCastleLevel", "nMobs":0},
 
@@ -335,15 +335,15 @@
 
          
   
-"Bandit1":{"kind":"RandomLevel", "depth":21, "file":"levelsDesc/KindLevel/BanditLevel.json", "music":"BanditLevel.ogg" ,"script":"scripts/actors/Levels/BanditLevel", "noBuild":true, "nMobs":0},
+"Bandit1":{"kind":"RandomLevel", "depth":21, "file":"levelsDesc/KindLevel/BanditLevel.json", "script":"scripts/actors/Levels/BanditLevel", "noBuild":true, "nMobs":0},
       
-"Bandit2":{"kind":"RandomLevel", "depth":22, "file":"levelsDesc/KindLevel/BanditLevel.json", "music":"BanditLevel.ogg" ,"script":"scripts/actors/Levels/BanditLevel", "noBuild":true, "nMobs":0},
+"Bandit2":{"kind":"RandomLevel", "depth":22, "file":"levelsDesc/KindLevel/BanditLevel.json", "script":"scripts/actors/Levels/BanditLevel", "noBuild":true, "nMobs":0},
       
-"Bandit3":{"kind":"RandomLevel", "depth":23, "file":"levelsDesc/KindLevel/BanditLevel.json", "music":"BanditLevel.ogg","script":"scripts/actors/Levels/BanditLevel", "noBuild":true, "nMobs":0},
+"Bandit3":{"kind":"RandomLevel", "depth":23, "file":"levelsDesc/KindLevel/BanditLevel.json", "script":"scripts/actors/Levels/BanditLevel", "noBuild":true, "nMobs":0},
       
-"Bandit4":{"kind":"RandomLevel", "depth":24, "file":"levelsDesc/KindLevel/BanditLevel.json", "music":"BanditLevel.ogg","script":"scripts/actors/Levels/BanditLevel", "noBuild":true, "nMobs":0},
+"Bandit4":{"kind":"RandomLevel", "depth":24, "file":"levelsDesc/KindLevel/BanditLevel.json", "script":"scripts/actors/Levels/BanditLevel", "noBuild":true, "nMobs":0},
       
-"Bandit5":{"kind":"PredesignedLevel", "depth":25, "file":"levelsDesc/BossLevel/BanditBossLevel.json", "music":"BanditLevel.ogg","script":"scripts/actors/Levels/BanditLevel", "nMobs":0},
+"Bandit5":{"kind":"PredesignedLevel", "depth":25, "file":"levelsDesc/BossLevel/BanditBossLevel.json", "script":"scripts/actors/Levels/BanditLevel", "nMobs":0},
       
 
 
@@ -406,15 +406,15 @@
 
 
 
-"Crab1":{"kind":"RandomLevel","depth":6,"file":"levelsDesc/KindLevel/CrabLevel.json", "music":"CrabLevel.ogg","script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
+"Crab1":{"kind":"RandomLevel","depth":6,"file":"levelsDesc/KindLevel/CrabLevel.json", "script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
 
-"Crab2":{"kind":"RandomLevel","depth":7,"file":"levelsDesc/KindLevel/CrabLevel.json", "music":"CrabLevel.ogg","script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
+"Crab2":{"kind":"RandomLevel","depth":7,"file":"levelsDesc/KindLevel/CrabLevel.json", "script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
 
-"Crab3":{"kind":"RandomLevel","depth":8,"file":"levelsDesc/KindLevel/CrabLevel.json", "music":"CrabLevel.ogg","script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
+"Crab3":{"kind":"RandomLevel","depth":8,"file":"levelsDesc/KindLevel/CrabLevel.json", "script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
 
-"Crab4":{"kind":"RandomLevel","depth":9,"file":"levelsDesc/KindLevel/CrabLevel.json", "music":"CrabLevel.ogg","script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
+"Crab4":{"kind":"RandomLevel","depth":9,"file":"levelsDesc/KindLevel/CrabLevel.json", "script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
       
-"Crab5":{"kind":"PredesignedLevel", "depth":10, "file":"levelsDesc/BossLevel/CrabBossLevel.json", "music":"CrabLevel.ogg","noFogOfWar":true ,"script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
+"Crab5":{"kind":"PredesignedLevel", "depth":10, "file":"levelsDesc/BossLevel/CrabBossLevel.json", "noFogOfWar":true ,"script":"scripts/actors/Levels/CrabLevel", "nMobs":0},
 
 
 
@@ -422,9 +422,9 @@
       
 "Mehanic2":{"kind":"PredesignedLevel", "depth":12, "file":"levelsDesc/KindLevel/MehanicLevel.json", "music":"MehanicLevel","script":"scripts/actors/Levels/MehanicLevel", "nMobs":0},
       
-"Mehanic3":{"kind":"PredesignedLevel", "depth":13, "file":"levelsDesc/KindLevel/MehanicLevel.json", "music":"MehanicLevel.ogg","script":"scripts/actors/Levels/MehanicLevel", "nMobs":0},
+"Mehanic3":{"kind":"PredesignedLevel", "depth":13, "file":"levelsDesc/KindLevel/MehanicLevel.json", "script":"scripts/actors/Levels/MehanicLevel", "nMobs":0},
       
-"Mehanic4":{"kind":"PredesignedLevel", "depth":14, "file":"levelsDesc/KindLevel/MehanicLevel.json", "music":"MehanicLevel.ogg","script":"scripts/actors/Levels/MehanicLevel", "nMobs":0},
+"Mehanic4":{"kind":"PredesignedLevel", "depth":14, "file":"levelsDesc/KindLevel/MehanicLevel.json", "script":"scripts/actors/Levels/MehanicLevel", "nMobs":0},
       
 "Mehanic5":{"kind":"PredesignedLevel", "depth":15, "file":"levelsDesc/BossLevel/MehanicBossLevel.json", "music":"MehanicLevel", "noFogOfWar":true ,"script":"scripts/actors/Levels/MehanicLevel", "nMobs":0},
 
@@ -438,15 +438,15 @@
 
 
 
-"DworfSewer1":{"kind":"PredesignedLevel", "depth":21, "file":"levelsDesc/KindLevel/DworfSewerLevel.json", "music":"DworfSewerLevel.ogg","script":"scripts/actors/Ginerators/DworfSewer",   "tiles":"tiles_dworf_sewer.png","water":"water_portal.png", "nMobs":0},
+"DworfSewer1":{"kind":"PredesignedLevel", "depth":21, "file":"levelsDesc/KindLevel/DworfSewerLevel.json", "script":"scripts/actors/Ginerators/DworfSewer",   "tiles":"tiles_dworf_sewer.png","water":"water_portal.png", "nMobs":0},
       
-"DworfSewer2":{"kind":"PredesignedLevel", "depth":22, "file":"levelsDesc/KindLevel/DworfSewerLevel.json", "music":"DworfSewerLevel.ogg","script":"scripts/actors/Ginerators/DworfSewer", "nMobs":0},
+"DworfSewer2":{"kind":"PredesignedLevel", "depth":22, "file":"levelsDesc/KindLevel/DworfSewerLevel.json", "script":"scripts/actors/Ginerators/DworfSewer", "nMobs":0},
       
-"DworfSewer3":{"kind":"PredesignedLevel", "depth":23, "file":"levelsDesc/KindLevel/DworfSewerLevel.json", "music":"DworfSewerLevel.ogg","script":"scripts/actors/Ginerators/DworfSewer", "nMobs":0},
+"DworfSewer3":{"kind":"PredesignedLevel", "depth":23, "file":"levelsDesc/KindLevel/DworfSewerLevel.json", "script":"scripts/actors/Ginerators/DworfSewer", "nMobs":0},
       
-"DworfSewer4":{"kind":"PredesignedLevel", "depth":24, "file":"levelsDesc/KindLevel/DworfSewerLevel.json", "music":"DworfSewerLevel.ogg","script":"scripts/actors/Ginerators/DworfSewer", "nMobs":0},
+"DworfSewer4":{"kind":"PredesignedLevel", "depth":24, "file":"levelsDesc/KindLevel/DworfSewerLevel.json", "script":"scripts/actors/Ginerators/DworfSewer", "nMobs":0},
       
-"DworfSewer5":{"kind":"PredesignedLevel", "depth":25, "file":"levelsDesc/BossLevel/DworfSewerBossLevel.json", "music":"DworfSewerLevel.ogg", "noFogOfWar":true , "nMobs":0},
+"DworfSewer5":{"kind":"PredesignedLevel", "depth":25, "file":"levelsDesc/BossLevel/DworfSewerBossLevel.json",  "noFogOfWar":true , "nMobs":0},
 
 
 
